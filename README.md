@@ -18,7 +18,7 @@
 - **Frontend**: HTML5, CSS3, JavaScript, Vue.js, Inertia.js, Tailwind CSS, TypeScript
 - **Backend**: PHP, Laravel
 - **Database**: MySQL  
-- **Others**: Git, Github, jQuery, Bootstrap, REST APIs
+- **Others**: Git, Github, jQuery, Bootstrap, REST APIs, Figma
 
 ---
 
