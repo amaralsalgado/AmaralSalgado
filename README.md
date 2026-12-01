@@ -18,7 +18,7 @@
 - **Frontend**: HTML5, CSS3, JavaScript, Vue.js, Inertia.js, Tailwind CSS, TypeScript
 - **Backend**: PHP, Laravel
 - **Database**: MySQL  
-- **Others**: Git, Github, jQuery, Bootstrap, REST APIs, Figma
+- **Others**: Git, Github, jQuery, Bootstrap, REST APIs, Figma, Docker, Linux, Bash scripting, CI/CD
 
 ---
 
@@ -30,7 +30,7 @@
 | **[WhatsLeads](https://whatsleads.io)** | Complete web solution for capturing and managing leads, integrated with WhatsApp.
 | **[API Províncias de Angola](https://angolaprovinciasapi.ao)** | An API which provides information about Angola Provinces
 | **[Wisne Security Website](https://wisnesecurity.oamaralsalgado.ao)** | Corporate website with admin panel for an Angolan security company.
-| **[Portfolio website](https://oamaralsalgado.ao)** | My previous Portfolio website
+| **[Portfolio website](https://oamaralsalgado.ao)** | My Portfolio website
 
 And so on... see: **[Portfolio website](https://oamaralsalgado.ao)**
 
